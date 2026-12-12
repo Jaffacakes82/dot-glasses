@@ -15,7 +15,7 @@
     <PackageReference Include="Aspire.Azure.Storage.Blobs" Version="13.4.6" />
     <PackageReference Include="FluentValidation.AspNetCore" Version="11.3.0" />
     <PackageReference Include="Microsoft.AspNetCore.Authentication.JwtBearer" Version="10.0.10" />
-    <PackageReference Include="Microsoft.AspNetCore.Identity.EntityFrameworkCore" Version="10.0.10" />
+    <PackageReference Include="Microsoft.AspNetCore.Identity.EntityFrameworkCore" Version="10.0.16" />
     <!-- Design-time only: EF Core tools require this on the startup project passed to
          `dotnet ef`, not just the project containing the DbContext (Infrastructure already has it). -->
     <PackageReference Include="Microsoft.EntityFrameworkCore.Design" Version="10.0.10">
